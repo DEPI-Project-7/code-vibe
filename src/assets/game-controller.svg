@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Game controller logo">
+  <title>Game Controller</title>
+  <g fill="none" fill-rule="evenodd">
+    <rect width="256" height="256" rx="20" fill="#000" />
+    <g transform="translate(18 46)">
+      <path d="M60 0c-33 0-60 27-60 60 0 33 27 60 60 60h116c33 0 60-27 60-60 0-33-27-60-60-60H60z" fill="#D94A4A"/>
+      <circle cx="48" cy="48" r="8" fill="#FFF"/>
+      <circle cx="72" cy="48" r="8" fill="#FFF"/>
+      <circle cx="96" cy="48" r="8" fill="#FFF"/>
+      <circle cx="120" cy="48" r="8" fill="#FFF"/>
+      <path d="M20 38h16v16H20z" fill="#FFF"/>
+      <path d="M26 44h4v4h-4z" fill="#D94A4A"/>
+    </g>
+  </g>
+</svg>
